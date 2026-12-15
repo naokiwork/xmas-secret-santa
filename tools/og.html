@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8">
+<!-- リンクプレビュー画像 public/og.png（1200x630）の元。Chrome のヘッドレスで撮影する -->
+<style>
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden;font-family:"Hiragino Maru Gothic ProN",sans-serif}
+  .og{width:1200px;height:630px;position:relative;color:#fff;background:radial-gradient(ellipse at 50% -10%,#c22a36 0%,#7d1420 45%,#3d0a12 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+  .og::before{content:"";position:absolute;inset:0;opacity:.08;background-image:repeating-linear-gradient(45deg,#fff 0 3px,transparent 3px 34px),repeating-linear-gradient(-45deg,#fff 0 3px,transparent 3px 34px)}
+  .e{font-size:150px;line-height:1;filter:drop-shadow(0 10px 20px rgba(0,0,0,.35))}
+  h1{margin:0;font-size:92px;letter-spacing:.06em;text-shadow:0 6px 24px rgba(0,0,0,.35)}
+  p{margin:0;font-size:38px;color:#ffe8a3}
+  .dots i{position:absolute;width:10px;height:10px;border-radius:50%;background:#fff;opacity:.8}
+</style></head>
+<body><div class="og"><div class="e">🎅🎁</div><h1>プレゼント交換くじ</h1><p>あなた専用のくじが届きました</p><div class="dots" id="d"></div></div>
+<script>for(let i=0;i<70;i++){const s=document.createElement('i');s.style.left=Math.random()*1200+'px';s.style.top=Math.random()*630+'px';const z=2+Math.random()*8;s.style.width=s.style.height=z+'px';document.getElementById('d').appendChild(s)}</script>
+</body></html>

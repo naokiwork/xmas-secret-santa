@@ -1,0 +1,13 @@
+{
+  // プレゼント交換くじ：静的ファイル + API（Worker）+ KV
+  "name": "xmas-secret-santa",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*", "/m/*", "/admin/*"]
+  },
+  // id を書かずにおくと、初回デプロイ時に Cloudflare が KV を自動で作成する
+  "kv_namespaces": [{ "binding": "EVENTS" }]
+}
