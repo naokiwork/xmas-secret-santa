@@ -143,3 +143,9 @@ footer { position: relative; z-index: 1; text-align: center; font-size: .75rem; 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* ---- スマホ・Safari 共通の調整 ---- */
+/* iOS の文字の自動拡大と、ダブルタップでの拡大を止める */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; touch-action: manipulation; }
+/* ボタンの長押しでコピーなどのメニューが出ないように */
+button, a, [role="button"] { -webkit-touch-callout: none; }
