@@ -149,3 +149,9 @@ footer { position: relative; z-index: 1; text-align: center; font-size: .75rem; 
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; touch-action: manipulation; }
 /* ボタンの長押しでコピーなどのメニューが出ないように */
 button, a, [role="button"] { -webkit-touch-callout: none; }
+
+/* おもちゃ箱（ほかのクリスマスアプリ）へのリンク */
+.hub-link { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 6px 12px; color: inherit; opacity: .85; font-size: .88rem; font-weight: bold; text-decoration: underline; text-underline-offset: 3px; }
+.hub-link:hover { opacity: 1; }
+.modal .hub-link, .modal-card .hub-link { display: flex; margin: 10px auto 0; }
+.hub-foot { text-align: center; margin: 8px 0 0; }
